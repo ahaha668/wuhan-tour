@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自然风光 · 江城漫游</title>
+<meta name="description" content="武汉自然风光漫游：东湖绿道、长江与汉江交汇、樱花季与湖畔四季，在百湖之市看见江城的另一面。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">江</span>江城漫游</a>
+    <button class="nav-toggle" aria-label="展开导航" aria-expanded="false">菜单</button>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="food.html">饮食</a>
+      <a href="landmarks.html">地标</a>
+      <a href="nature.html" class="active">风光</a>
+      <a href="culture.html">文化</a>
+      <a href="economy.html">发展</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="hero-bg" style="background-image:url('images/nature-eastlake.jpg')"></div>
+    <div class="wrap page-hero-inner">
+      <div class="crumb"><a href="index.html">首页</a> / 03 自然风光</div>
+      <div class="eyebrow" style="margin-top:22px">百湖之市 · 江湖相逢</div>
+      <h1>水给城市留的白</h1>
+      <p>武汉被称为"百湖之市"。长江与汉江从城中穿过，东湖、南湖、墨水湖散落各处。水面让密集的城市有了呼吸的空隙，也让四季的轮换格外明显。</p>
+    </div>
+  </section>
+
+  <section class="parallax" style="background-image:url('images/nature-park.jpg')">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center;color:#f4dfb6">东湖</div>
+      <h3>在城市中心，划一整天的船</h3>
+      <p>东湖水域辽阔，湖岸线曲折。沿着绿道骑行，或坐在湖边发呆，都是武汉人周末的常规选项。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">三种水色</div>
+        <h2>江、湖与花，构成江城的自然底色</h2>
+        <p class="lead">水不只是景观，也是武汉人理解季节、安排周末的方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="reveal" style="background:var(--paper-white);border:1px solid var(--line);border-radius:14px;overflow:hidden">
+          <img src="images/nature-eastlake.jpg" alt="东湖与城市天际线" style="width:100%;height:240px;object-fit:cover">
+          <div style="padding:26px">
+            <div class="eyebrow">湖</div>
+            <h3 style="font-family:var(--serif);font-size:24px;margin:0 0 10px;color:var(--river-deep)">东湖绿道</h3>
+            <p style="color:var(--ink-soft);margin:0;font-size:15px">听涛、磨山、落雁等片区连成一线。跑步、骑行、看日落，湖风把城市的节奏慢了下来。</p>
+          </div>
+        </article>
+        <article class="reveal" style="background:var(--paper-white);border:1px solid var(--line);border-radius:14px;overflow:hidden">
+          <img src="images/nature-riverbank.jpg" alt="江边的木栈道与骑行者" style="width:100%;height:240px;object-fit:cover">
+          <div style="padding:26px">
+            <div class="eyebrow">江</div>
+            <h3 style="font-family:var(--serif);font-size:24px;margin:0 0 10px;color:var(--river-deep)">两江交汇</h3>
+            <p style="color:var(--ink-soft);margin:0;font-size:15px">长江与汉江在城中合流。晴日里站在江边，能看见两条水色的边界，这是武汉最特别的地理画面。</p>
+          </div>
+        </article>
+        <article class="reveal" style="background:var(--paper-white);border:1px solid var(--line);border-radius:14px;overflow:hidden">
+          <img src="images/nature-sakura-path.jpg" alt="春日樱花步道" style="width:100%;height:240px;object-fit:cover">
+          <div style="padding:26px">
+            <div class="eyebrow">花</div>
+            <h3 style="font-family:var(--serif);font-size:24px;margin:0 0 10px;color:var(--river-deep)">樱花季</h3>
+            <p style="color:var(--ink-soft);margin:0;font-size:15px">每年三月，校园与湖畔的樱花陆续开放。粉色的花与灰色的老建筑同框，是武汉最有辨识度的春天。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">四季切换</div>
+        <h2>同一个湖，四种不同的武汉</h2>
+        <p class="lead">点击季节标签，看看这座城市在一年里如何换装。</p>
+      </div>
+      <div class="reveal" data-tab-group="seasons">
+        <div class="tab-bar gold">
+          <button class="active" data-tab-btn="spring">春 · 樱</button>
+          <button data-tab-btn="summer">夏 · 湖</button>
+          <button data-tab-btn="autumn">秋 · 叶</button>
+          <button data-tab-btn="winter">冬 · 暮</button>
+        </div>
+        <div class="season-panel active" data-tab-panel="spring">
+          <img src="images/nature-sakura.jpg" alt="中式亭台边的春日樱花">
+          <div><h3>春天，从一场樱花雨开始</h3><p>三月的武汉，樱花从校园、公园与湖岸同时开放。风一吹，花瓣落在石板路和老屋顶上。赏花的人挤满小路，却在抬头那一秒安静下来。</p></div>
+        </div>
+        <div class="season-panel" data-tab-panel="summer">
+          <img src="images/nature-moshui.jpg" alt="墨水湖上的桥梁">
+          <div><h3>夏天，把时间交给湖水</h3><p>水汽充沛的江城夏天闷热，湖面却总有风。傍晚的绿道上挤满骑车和散步的人，等太阳落下去，水面才会慢慢凉下来。</p></div>
+        </div>
+        <div class="season-panel" data-tab-panel="autumn">
+          <img src="images/culture-street.jpg" alt="武汉秋日的林荫街道">
+          <div><h3>秋天，梧桐叶铺满街道</h3><p>武汉的秋天短而干脆。树叶变色，江风变凉，老街上的光影变得柔和。这是一年中最适合步行探访老城区的季节。</p></div>
+        </div>
+        <div class="season-panel" data-tab-panel="winter">
+          <img src="images/nature-sunset.jpg" alt="江面上的冬日落日">
+          <div><h3>冬天，江面显得更开阔</h3><p>水汽重的时候，江上会有薄雾。落日把水面染成金红色，桥的剪影横在远处。武汉的冬天不算严寒，但足够让人想喝一碗热藕汤。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parallax" style="background-image:url('images/nature-riverbank.jpg')">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center;color:#f4dfb6">两江四岸</div>
+      <h3>沿着水走，才看得懂这座城</h3>
+      <p>一座桥、一轮渡、一段江滩步道，是认识武汉最直接的方式。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split reverse">
+      <figure class="split-media reveal">
+        <img src="images/nature-park.jpg" alt="武汉城中公园的鸟瞰景色">
+        <figcaption>城市里的绿意 · 公园与湖泊</figcaption>
+      </figure>
+      <div class="reveal">
+        <div class="eyebrow">城市之外</div>
+        <h2>往北走，还有山与草原</h2>
+        <p>在黄陂方向，木兰山、木兰草原等景区把城市生活切换到另一种节奏。山势不险，适合周末自驾，也适合带孩子走走。</p>
+        <p>自然风光对武汉来说，从来不是城市的背景板。它解释了为什么这里的人爱在江边散步、爱在湖边骑车，也解释了为什么"看水"本身就是一种日常娱乐。</p>
+        <ul class="feature-list">
+          <li>东湖：城市中心的巨大绿肺</li>
+          <li>两江：长江与汉江的水色交汇</li>
+          <li>黄陂：木兰山与木兰草原的郊野路线</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="section-head reveal"><div class="eyebrow">水边速写</div><h2>随手一拍，都是江城的样子</h2></div>
+      <div class="gallery">
+        <figure class="reveal"><img src="images/nature-eastlake.jpg" alt="湖畔城市"><figcaption>东湖畔</figcaption></figure>
+        <figure class="reveal"><img src="images/nature-sakura.jpg" alt="樱花与亭台"><figcaption>春日樱花</figcaption></figure>
+        <figure class="reveal"><img src="images/nature-moshui.jpg" alt="湖上桥梁"><figcaption>墨水湖</figcaption></figure>
+        <figure class="reveal"><img src="images/nature-sunset.jpg" alt="江上落日"><figcaption>江上落日</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div><h3>江城漫游</h3><p>一份关于武汉的城市漫游手册。五个主题，从早餐的烟火气走到光谷的实验室，试着拼出这座城市完整的样子。</p></div>
+      <div class="footer-nav">
+        <a href="index.html">返回首页</a>
+        <a href="food.html">饮食 · 过早与宵夜</a>
+        <a href="landmarks.html">地标 · 楼关桥校</a>
+        <a href="culture.html">文化 · 楚风与首义</a>
+        <a href="economy.html">发展 · 光谷与车谷</a>
+        <a href="nature.html">风光 · 江湖与四季</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>江城漫游 · 武汉主题网页</span><span>图片来源：Pexels 免费图库</span></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
